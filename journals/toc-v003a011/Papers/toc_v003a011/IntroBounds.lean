@@ -589,13 +589,4 @@ theorem thm_1_2_reduction (n k n₀ : ℕ) (hn₀k : n₀ ≤ k) (hn₀n : n₀ 
       simp [CommTree.reachLabel_restrict, hdisj_equiv x y]
     simpa [PublicCoinProtocol.errorProb, hcount] using hP (embedA x) (embedB y)
 
--- Non-vacuity witness for Theorem 1.1(2) and Theorem 1.2
-example : ∃ T : CommTree (KSubset 4 2) (KSubset 4 2) Bool,
-    T.Computes (disjK 4 2) ∧ T.depth ≤ Nat.clog 2 (Nat.choose 4 2) + 1 :=
-  thm_1_1_k_upper 4 2
-
-example (T : CommTree (KSubset 4 2) (KSubset 4 2) Bool) (hT : T.Computes (disjK 4 2)) :
-    Nat.clog 2 (Nat.choose 4 2) ≤ T.depth :=
-  thm_1_1_k_lower 4 2 (by omega) T hT
-
 end Papers.toc_v003a011

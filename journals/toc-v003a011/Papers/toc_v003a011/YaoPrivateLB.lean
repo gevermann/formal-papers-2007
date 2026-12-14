@@ -32,7 +32,7 @@ open CommunicationComplexity
 
 /-- A Boolean matrix `f : X × Y → Bool` is **non-redundant** if no two rows are identical and
 no two columns are identical (Håstad–Wigderson 2007, Section 6). -/
-def NonRedundant {X Y : Type*} (f : X × Y → Bool) : Prop :=
+@[expose] def NonRedundant {X Y : Type*} (f : X × Y → Bool) : Prop :=
   (∀ x₁ x₂ : X, x₁ ≠ x₂ → ∃ y : Y, f (x₁, y) ≠ f (x₂, y)) ∧
   (∀ y₁ y₂ : Y, y₁ ≠ y₂ → ∃ x : X, f (x, y₁) ≠ f (x, y₂))
 

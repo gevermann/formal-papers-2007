@@ -20,8 +20,8 @@
 | Theorem 1.3 (Public-coin $O(k)$ upper bound) | `Papers.toc_v003a011.thm_1_3` | [`DownwardReduction.lean`](Papers/toc_v003a011/DownwardReduction.lean) |
 | Theorem 1.4 (Private-coin $O(k + \log \log n)$ upper bound) | `Papers.toc_v003a011.thm_1_4` | [`NewmanAndPrivate.lean`](Papers/toc_v003a011/NewmanAndPrivate.lean) |
 | Theorem 1.5 (Zero-error / Las Vegas $O(k)$ disjoint, $O(k + \log n)$ non-disjoint) | `Papers.toc_v003a011.thm_1_5` | [`LasVegasNotDisjoint.lean`](Papers/toc_v003a011/LasVegasNotDisjoint.lean) |
-| Theorem 3.1 (Simultaneous / one-round $O(k \log k)$ protocol) | `Papers.toc_v003a011.thm_3_1` | [`Simultaneous.lean`](Papers/toc_v003a011/Simultaneous.lean) |
-| Lemma 5.1 (Deterministic $O(k + \log n)$ set disjointness) | `Papers.toc_v003a011.lemma_5_1` | [`LasVegas.lean`](Papers/toc_v003a011/LasVegas.lean) |
+| Theorem 3.1 (Simultaneous / one-round $O(2^{2k})$ protocol) | `Papers.toc_v003a011.thm_3_1` | [`Simultaneous.lean`](Papers/toc_v003a011/Simultaneous.lean) |
+| Lemma 5.1 (Las Vegas $\Omega(\log n)$ expected-communication lower bound for $\mathrm{DISJ}^n_1$) | `Papers.toc_v003a011.lemma_5_1` | [`LasVegas.lean`](Papers/toc_v003a011/LasVegas.lean) |
 | Theorem 6.1 (Yao's private-coin $\Omega(\log \log n)$ lower bound) | `Papers.toc_v003a011.thm_6_1` | [`YaoPrivateLB.lean`](Papers/toc_v003a011/YaoPrivateLB.lean) |
 
 ## Module Structure
@@ -33,7 +33,7 @@
 - [`DownwardReduction.lean`](Papers/toc_v003a011/DownwardReduction.lean): Multi-phase downward reduction (`downwardTree`) and proof of Theorem 1.3.
 - [`NewmanAndPrivate.lean`](Papers/toc_v003a011/NewmanAndPrivate.lean): Newman's theorem (`newman_public_to_private`) and proof of Theorem 1.4.
 - [`YaoPrivateLB.lean`](Papers/toc_v003a011/YaoPrivateLB.lean): Non-redundant Boolean function private-coin lower bound (Theorem 6.1).
-- [`LasVegas.lean`](Papers/toc_v003a011/LasVegas.lean): Deterministic protocol (`lemma_5_1`), Las Vegas protocol tree (`lvTree`), and Markov/intersection lemmas.
+- [`LasVegas.lean`](Papers/toc_v003a011/LasVegas.lean): Las Vegas $\Omega(\log n)$ lower bound (`lemma_5_1`), Las Vegas protocol tree (`lvTree`), and Markov/intersection lemmas.
 - [`LasVegasBounds.lean`](Papers/toc_v003a011/LasVegasBounds.lean): Expected communication bound for disjoint instances (`lvTree_expectedCost_disjoint`).
 - [`LasVegasNotDisjoint.lean`](Papers/toc_v003a011/LasVegasNotDisjoint.lean): Expected communication bound for non-disjoint instances and Theorem 1.5 (`thm_1_5`).
 
